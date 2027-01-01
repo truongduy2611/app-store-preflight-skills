@@ -52,7 +52,7 @@ Not guideline text, but these block submission or distribution:
 
 - [ ] **4.1** — Not a copycat of another app
 - [ ] **4.2** — Meaningful functionality beyond a repackaged website
-- [ ] **4.3(b)** — Not another undifferentiated app in a saturated category (dating, flashlight, wallpaper, simple timer, etc.)
+- [ ] **4.3(b)** — Not another undifferentiated app in a saturated category (dating, flashlight, wallpaper, simple timer, etc.) (see `references/rules/design/lookalike_apps.md`)
 - [ ] **4.8** — If social logins offered, must also offer Sign in with Apple (or equivalent)
 - [ ] **4.0** — Sign in with Apple: don't re-ask name/email already provided by SIWA
 - [ ] **2.5.1** — Only public APIs; current OS; frameworks for intended purposes

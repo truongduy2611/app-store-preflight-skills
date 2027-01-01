@@ -83,6 +83,7 @@ All rules live in `references/rules/`, organized by category:
 |------|-----------|----------------|
 | [sign_in_with_apple](./references/rules/design/sign_in_with_apple.md) | 4.0 | Asking name/email after SIWA |
 | [minimum_functionality](./references/rules/design/minimum_functionality.md) | 4.2, 4.3 | WebView wrappers, apps with < 3 screens, no unique value, saturated categories |
+| [lookalike_apps](./references/rules/design/lookalike_apps.md) | 4.3(b) | Too many apps for the same job, no difference a reviewer can see, difference missing from the review notes |
 | [hidden_features](./references/rules/design/hidden_features.md) | 2.5.19 | Review-mode detection, time bombs, undocumented feature flags, obfuscated functionality |
 
 ### Entitlements (`references/rules/entitlements/`)
